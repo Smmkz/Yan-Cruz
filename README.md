@@ -16,8 +16,8 @@ markdown
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Yan-Cruz&layout=compact&theme=radical&hide_border=true&border_radius=15)  
-![Yan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yan-Cruz&show_icons=true&theme=radical&hide_border=true&border_radius=15)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YanHCruz&layout=compact&theme=radical&hide_border=true&border_radius=15)  
+![Yan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YanHCruz&show_icons=true&theme=radical&hide_border=true&border_radius=15)
 
 </div>
 
