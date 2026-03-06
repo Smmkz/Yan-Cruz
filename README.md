@@ -6,7 +6,7 @@ markdown
 
 ### 💡 Sobre mim  
 - 🔭 **Interesses:** Programador apaixonado por desenvolvimento web e criação de soluções criativas.
-- 📚 **Atualmente aprendendo:** Python, Banco de Dados e JavaScript.
+- 📚 **Atualmente trabalhando com:** SQLServer, PHP, React, VB.Net.
 - 🤝 **Aberto a colaborações:** Projetos de sites, aplicações interativas e back-end.
 - 📫 **Como me encontrar:** [yhenrique041@gmail.com](mailto:yhenrique041@gmail.com).
 
@@ -30,8 +30,9 @@ markdown
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50"/> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50"/> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50"/> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50" height="50"/> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlserver/sqlserver-original.svg" width="50" height="50"/> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vbnet/vbnet-original.svg" width="50" height="50"/> 
 
 </div>
 
