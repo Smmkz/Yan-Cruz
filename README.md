@@ -16,8 +16,8 @@ markdown
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YanHCruz&layout=compact&theme=radical&hide_border=true&border_radius=15)  
-![Yan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YanHCruz&show_icons=true&theme=radical&hide_border=true&border_radius=15)
+![Minhas Estatísticas](https://github-readme-stats-extended.vercel.app/api?username=YanHCruz&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=YanHCruz&layout=compact&theme=dark)
 
 </div>
 
@@ -31,8 +31,13 @@ markdown
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50"/> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50" height="50"/> 
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlserver/sqlserver-original.svg" width="50" height="50"/> 
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vbnet/vbnet-original.svg" width="50" height="50"/> --> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="50" height="50" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualbasic/visualbasic-original.svg" width="50" height="50" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="50" height="50" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50" height="50" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="50" height="50" />
+                    
+          
 
 </div>
 
